@@ -12,7 +12,7 @@ Paste-ready fields for each store. Screenshots: `store/screenshots/*.png` (1280Ã
 
 **Categories:** Web Development, Appearance
 
-**Tags:** jira, diff, history, productivity, atlassian
+**Tags:** none (AMO uses a fixed tag list and none of them fit)
 
 **Description:**
 
