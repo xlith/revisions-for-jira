@@ -10,7 +10,7 @@ Paste-ready fields for each store. Screenshots: `store/screenshots/*.png` (1280Ã
 
 > Visual history of every Jira issue description change: see each edit as a diff, compare any two revisions, and collapse the issue sidebar. For self-hosted Jira (Data Center & Server).
 
-**Categories:** Productivity (add Other if a second one is required)
+**Categories:** Web Development, Appearance
 
 **Tags:** jira, diff, history, productivity, atlassian
 
