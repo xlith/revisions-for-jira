@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Regenerates README (2x) and store (1280x800) screenshots from the demo page. Needs Google Chrome.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+CH="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
+npx vite build --config demo/vite.config.ts >/dev/null
+python3 -m http.server 4173 --bind 127.0.0.1 --directory .output/demo >/dev/null 2>&1 &
+SERVER=$!
+trap 'kill $SERVER' EXIT
+sleep 1
+
+cap() { # name query scale outdir [width height page]
+  "$CH" --headless=new --disable-gpu --hide-scrollbars --force-prefers-reduced-motion \
+    --force-device-scale-factor="$3" --window-size="${5:-1280},${6:-800}" --virtual-time-budget=4000 \
+    --screenshot="$4/$1.png" "http://127.0.0.1:4173/${7:-index.html}?$2" 2>/dev/null
+}
+for target in "2 docs/screenshots" "1 store/screenshots"; do
+  set -- $target
+  cap 1-compare     "tab&compact&compare=2,4&layout=split&collapsed" "$1" "$2"
+  cap 2-inline      "tab&compact&rev=2" "$1" "$2"
+  cap 3-formatting  "tab&compact&rev=3" "$1" "$2"
+  cap 4-source      "tab&compact&rev=4&mode=source&layout=split" "$1" "$2"
+  cap 5-collapsed   "tab&compact&rev=4&collapsed" "$1" "$2"
+done
+cap popup "on" 2 docs/screenshots 332 236 popup.html
+echo "Screenshots written to docs/screenshots and store/screenshots"

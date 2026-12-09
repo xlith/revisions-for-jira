@@ -1,0 +1,31 @@
+/* A neutral stand-in for a Jira DC issue page, only for the demo and screenshots. */
+:root { --ds-text: #172b4d; }
+body { margin: 0; font: 14px/20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Ubuntu, sans-serif; color: #172b4d; background: #fff; }
+.topbar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 20px; height: 56px; padding: 0 20px; background: #fff; border-bottom: 1px solid #091e4224; }
+.logo { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; }
+.logo-mark { width: 22px; height: 22px; border-radius: 5px; background: linear-gradient(135deg, #6e5dc6, #388bff); }
+.topbar nav { display: flex; gap: 18px; color: #44546f; font-weight: 500; }
+.create { background: #0c66e4; color: #fff; border: 0; border-radius: 3px; height: 32px; padding: 0 12px; font-weight: 500; }
+.search { margin-left: auto; height: 30px; width: 200px; border: 1px solid #091e4224; border-radius: 3px; padding: 0 8px; }
+.issue { padding: 16px 24px 48px; }
+.crumbs { color: #626f86; font-size: 13px; } .crumbs a { color: #0c66e4; }
+h1 { font-size: 24px; font-weight: 500; margin: 6px 0 12px; }
+.ops { display: flex; gap: 6px; margin-bottom: 16px; }
+.ops button { height: 30px; padding: 0 10px; border: 0; border-radius: 3px; background: #091e420f; font: inherit; color: #172b4d; }
+.ops .gap { width: 12px; } .ops .status { background: #0c66e4; color: #fff; }
+.aui-group { display: flex; gap: 32px; align-items: flex-start; }
+.issue-main-column { flex: 1; min-width: 0; }
+.issue-side-column { width: 320px; flex: none; }
+.module { margin-bottom: 20px; }
+.module h4 { margin: 0 0 8px; font-size: 14px; font-weight: 600; padding-bottom: 4px; }
+.details { display: grid; grid-template-columns: 110px 1fr; gap: 4px 12px; margin: 0; }
+.details dt { color: #626f86; } .details dd { margin: 0; }
+.issue-main-column .details { grid-template-columns: 110px 1fr 110px 1fr; }
+.lz { font-size: 11px; font-weight: 700; padding: 0 4px; border-radius: 3px; background: #e9f2ff; color: #0055cc; }
+.desc h2 { font-size: 16px; margin: 12px 0 4px; } .desc p, .desc ul, .desc ol { margin: 4px 0; }
+.tabs { display: flex; gap: 0; list-style: none; margin: 0 0 8px; padding: 0; border-bottom: 2px solid #091e4224; }
+.tabs .menu-item a { display: block; padding: 6px 10px; color: #44546f; text-decoration: none; margin-bottom: -2px; border-bottom: 2px solid transparent; }
+.tabs .menu-item.active a { color: #0c66e4; border-bottom-color: #0c66e4; }
+.tabs strong { font-weight: 500; }
+.comment { padding: 10px 0; border-bottom: 1px solid #091e420f; } .comment p { margin: 4px 0 0; }
+.compact .module.hide-compact { display: none; }

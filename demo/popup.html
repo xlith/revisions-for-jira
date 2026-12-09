@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="UTF-8" /><title>Popup demo</title></head>
+  <body style="margin:0">
+    <div id="app"></div>
+    <script type="module">
+      globalThis.browser = {
+        tabs: { query: async () => [{ id: 1, url: 'https://jira.example.com/browse/PAY-142' }], reload() {} },
+        permissions: { contains: async () => new URLSearchParams(location.search).has('on'), request: async () => true, remove: async () => true },
+      };
+      import('../src/entrypoints/popup/main.tsx');
+    </script>
+  </body>
+</html>

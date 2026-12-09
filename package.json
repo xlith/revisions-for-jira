@@ -1,0 +1,33 @@
+{
+  "name": "revisions-for-jira",
+  "version": "1.0.0",
+  "description": "Collapsible sidebar and visual description history for self-hosted Jira (Data Center & Server).",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt -b firefox --mv3",
+    "build": "wxt build -b firefox --mv3",
+    "build:chrome": "wxt build -b chrome",
+    "zip:firefox": "wxt zip -b firefox --mv3",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "postinstall": "wxt prepare",
+    "demo": "vite --config demo/vite.config.ts",
+    "screenshots": "./scripts/screenshots.sh",
+    "zip:chrome": "wxt zip -b chrome",
+    "build:safari": "wxt build -b safari --mv3"
+  },
+  "dependencies": {
+    "diff": "^9.0.0",
+    "dompurify": "^3.5.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}
