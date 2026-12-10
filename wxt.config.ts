@@ -19,6 +19,6 @@ export default defineConfig({
     },
   }),
   zip: {
-    includeSources: ['src', 'public', 'assets', 'package.json', 'package-lock.json', 'tsconfig.json', 'wxt.config.ts', 'README.md', 'LICENSE'],
+    includeSources: ['src', 'public', 'assets', 'package.json', 'package-lock.json', 'tsconfig.json', 'wxt.config.ts', 'README.md', 'PRIVACY.md', 'LICENSE'],
   },
 });

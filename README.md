@@ -64,6 +64,8 @@ Then open any Jira issue, click the **Revisions for Jira** toolbar button and ch
   Jira to render wiki markup. **Nothing is sent anywhere else.** No analytics, no tracking, no remote code.
 - The only things stored are your preferences (sidebar state, diff view), kept in your browser.
 
+Full policy: [PRIVACY.md](PRIVACY.md).
+
 ## Compatibility
 
 Jira Data Center and Server, using the standard issue view (`/browse/KEY-123`).
