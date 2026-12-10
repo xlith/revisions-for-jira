@@ -52,7 +52,7 @@ function Popup() {
           <p class="muted small">
             {state.enabled
               ? 'Active on issue pages of this site only.'
-              : 'Firefox will ask once for access to this site. Nothing else is accessed or sent anywhere.'}
+              : 'Your browser will ask once for access to this site. Nothing else is accessed or sent anywhere.'}
           </p>
         </section>
       )}

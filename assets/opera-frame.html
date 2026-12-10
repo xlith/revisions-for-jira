@@ -1,0 +1,10 @@
+<!doctype html>
+<!-- Frames an Opera window capture (assets/opera-raw/*.png, with macOS shadow) on a 3:2 canvas for Opera add-ons. -->
+<html><head><meta charset="utf-8"><style>
+  html, body { margin: 0; width: 612px; height: 408px; overflow: hidden; }
+  body { display: grid; place-items: center; background: linear-gradient(160deg, #f7f8f9, #e9ebee); }
+  img { max-width: 612px; max-height: 408px; }
+</style></head>
+<body><img id="shot" alt=""></body>
+<script>document.getElementById('shot').src = 'opera-raw/' + location.hash.slice(1) + '.png';</script>
+</html>
