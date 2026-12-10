@@ -20,5 +20,6 @@ export default defineConfig({
   }),
   zip: {
     includeSources: ['src', 'public', 'assets', 'package.json', 'package-lock.json', 'tsconfig.json', 'wxt.config.ts', 'README.md', 'PRIVACY.md', 'LICENSE'],
+    excludeSources: ['assets/opera-raw/**', 'assets/*.html'], // store artwork, not needed to build
   },
 });
