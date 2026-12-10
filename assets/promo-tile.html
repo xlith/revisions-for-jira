@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Chrome Web Store small promo tile (440×280). Render: npm run screenshots -->
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; width: 440px; height: 280px; overflow: hidden; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: radial-gradient(120% 140% at 0% 0%, #388bff 0%, #0c66e4 55%, #0747a6 100%);
+    color: #fff; display: flex; align-items: center; gap: 22px; padding: 0 28px; box-sizing: border-box;
+  }
+  .text { flex: 1; min-width: 0; }
+  .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .brand img { width: 40px; height: 40px; border-radius: 9px; box-shadow: 0 0 0 2px #ffffffd9, 0 4px 12px #0004; }
+  h1 { margin: 0; font-size: 23px; line-height: 1.15; font-weight: 700; letter-spacing: -.01em; }
+  p { margin: 8px 0 0; font-size: 15px; line-height: 1.35; color: #e9f2ff; }
+  .card {
+    width: 178px; flex: none; background: #fff; border-radius: 10px; padding: 14px 14px 16px;
+    box-shadow: 0 10px 28px #091e4259, 0 0 1px #091e424f; color: #172b4d; transform: rotate(-2deg);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 13px; font-weight: 600; }
+  .line { font-size: 11.5px; line-height: 1.7; }
+  del { background: #ffeceb; color: #ae2e24; text-decoration: line-through; border-radius: 3px; padding: 0 2px; }
+  ins { background: #dcfff1; color: #216e4e; text-decoration: none; border-radius: 3px; padding: 0 2px; box-shadow: inset 0 -1px 0 #22a06b; }
+  .stats { margin-top: 10px; font: 600 11px ui-monospace, Menlo, monospace; }
+  .stats b { color: #216e4e; margin-right: 6px; } .stats i { color: #ae2e24; font-style: normal; }
+</style>
+</head>
+<body>
+  <div class="text">
+    <div class="brand"><img src="../public/icon/128.png" alt="" /></div>
+    <h1>Revisions for Jira</h1>
+    <p>See every description change as a visual diff.</p>
+  </div>
+  <div class="card">
+    <h2>Overview</h2>
+    <div class="line">Cards are <ins>tokenised and</ins> stored by our provider.</div>
+    <div class="line">List sorted <del>newest</del> <ins>most recently used</ins> first.</div>
+    <div class="stats"><b>+5</b><i>−1</i></div>
+  </div>
+</body>
+</html>
