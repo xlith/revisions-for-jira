@@ -23,6 +23,12 @@ for target in "2 docs/screenshots" "1 store/screenshots"; do
   cap 5-collapsed   "tab&compact&rev=4&collapsed" "$1" "$2"
 done
 cap popup "on" 2 docs/screenshots 332 236 popup.html
+# Opera add-ons (612x408)
+mkdir -p store/opera
+cap 1-compare    "tab&compact&compare=2,4&layout=split&collapsed" 0.5 store/opera 1224 816
+cap 2-inline     "tab&compact&rev=2" 0.5 store/opera 1224 816
+cap 3-formatting "tab&compact&rev=3" 0.5 store/opera 1224 816
+cap 5-collapsed  "tab&compact&rev=4&collapsed" 0.5 store/opera 1224 816
 # App Store iPad 13" (2752x2064 landscape)
 mkdir -p store/ipad
 cap 1-compare    "tab&compact&compare=2,4&layout=split&collapsed" 2 store/ipad 1376 1032
