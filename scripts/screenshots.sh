@@ -32,4 +32,5 @@ cap 4-source     "tab&compact&rev=4&mode=source&layout=split" 2 store/ipad 1376 
 "$CH" --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files --window-size=440,280 \
   --screenshot=store/promo-tile-440x280.png "file://$PWD/assets/promo-tile.html" 2>/dev/null
 rsvg-convert -w 128 -h 128 assets/store-icon.svg -o store/store-icon-128.png
+rsvg-convert -w 64 -h 64 assets/icon.svg -o store/opera-icon-64.png
 echo "Screenshots written to docs/screenshots and store/screenshots"
