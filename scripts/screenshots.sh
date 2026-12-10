@@ -23,6 +23,12 @@ for target in "2 docs/screenshots" "1 store/screenshots"; do
   cap 5-collapsed   "tab&compact&rev=4&collapsed" "$1" "$2"
 done
 cap popup "on" 2 docs/screenshots 332 236 popup.html
+# App Store iPad 13" (2752x2064 landscape)
+mkdir -p store/ipad
+cap 1-compare    "tab&compact&compare=2,4&layout=split&collapsed" 2 store/ipad 1376 1032
+cap 2-inline     "tab&compact&rev=2" 2 store/ipad 1376 1032
+cap 3-formatting "tab&compact&rev=3" 2 store/ipad 1376 1032
+cap 4-source     "tab&compact&rev=4&mode=source&layout=split" 2 store/ipad 1376 1032
 "$CH" --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files --window-size=440,280 \
   --screenshot=store/promo-tile-440x280.png "file://$PWD/assets/promo-tile.html" 2>/dev/null
 rsvg-convert -w 128 -h 128 assets/store-icon.svg -o store/store-icon-128.png

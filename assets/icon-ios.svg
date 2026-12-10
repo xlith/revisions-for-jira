@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- iOS app icon: opaque full-bleed square, the system applies the mask -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#388BFF"/>
+      <stop offset="1" stop-color="#0C66E4"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#bg)"/>
+  <rect x="24" y="28" width="56" height="16" rx="8" fill="#fff" fill-opacity=".9"/>
+  <rect x="24" y="56" width="80" height="16" rx="8" fill="#4BCE97"/>
+  <rect x="24" y="84" width="44" height="16" rx="8" fill="#F87168"/>
+</svg>
